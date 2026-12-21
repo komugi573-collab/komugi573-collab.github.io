@@ -179,8 +179,8 @@
 
   const ZONE_LINES = {
     'trailer': { mood: 'excited', text: 'Трейлер! Включай звук — там вся атмосфера.' },
-    'version': { mood: 'proud', text: 'Версия 3.0 — «Зимняя сказка курятника». Громко звучит, правда?' },
-    'history': { mood: 'curious', text: 'История проекта: от 2.1 до 3.0. Много шагов!' },
+    'version': { mood: 'proud', text: 'Chicken Archer 3.1 уже доступна! Загляни в раздел загрузки.' },
+    'history': { mood: 'curious', text: 'История проекта: от 2.1 до 3.1. Много шагов!' },
     'behind-scenes': { mood: 'curious', text: 'Тут истории за кулисами. Откроешь парочку?' },
     'flame': { mood: 'confused', text: 'Ух, жарковато! Это уже FLAME — отдельный проект.' },
     'faq': { mood: 'focused', text: 'Есть вопрос? Ответ, скорее всего, где-то здесь.' },
